@@ -1,0 +1,170 @@
+[
+  {
+    "stratum": 0,
+    "match_id": "J03WMX",
+    "team_id": "DFL-CLU-000008",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 1,
+    "match_id": "J03WMX",
+    "team_id": "DFL-CLU-00000G",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 2,
+    "match_id": "J03WMX",
+    "team_id": "DFL-CLU-000008",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 3,
+    "match_id": "J03WMX",
+    "team_id": "DFL-CLU-00000G",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 4,
+    "match_id": "J03WN1",
+    "team_id": "DFL-CLU-00000B",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 5,
+    "match_id": "J03WN1",
+    "team_id": "DFL-CLU-00000S",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 6,
+    "match_id": "J03WN1",
+    "team_id": "DFL-CLU-00000B",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 7,
+    "match_id": "J03WN1",
+    "team_id": "DFL-CLU-00000S",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 8,
+    "match_id": "J03WOH",
+    "team_id": "DFL-CLU-00000P",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 9,
+    "match_id": "J03WOH",
+    "team_id": "DFL-CLU-000011",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 10,
+    "match_id": "J03WOH",
+    "team_id": "DFL-CLU-00000P",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 11,
+    "match_id": "J03WOH",
+    "team_id": "DFL-CLU-000011",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 12,
+    "match_id": "J03WOY",
+    "team_id": "DFL-CLU-00000P",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 13,
+    "match_id": "J03WOY",
+    "team_id": "DFL-CLU-00000Q",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 14,
+    "match_id": "J03WOY",
+    "team_id": "DFL-CLU-00000P",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 15,
+    "match_id": "J03WOY",
+    "team_id": "DFL-CLU-00000Q",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 16,
+    "match_id": "J03WPY",
+    "team_id": "DFL-CLU-000005",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 17,
+    "match_id": "J03WPY",
+    "team_id": "DFL-CLU-00000P",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 18,
+    "match_id": "J03WPY",
+    "team_id": "DFL-CLU-000005",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 19,
+    "match_id": "J03WPY",
+    "team_id": "DFL-CLU-00000P",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 20,
+    "match_id": "J03WQQ",
+    "team_id": "DFL-CLU-00000H",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 21,
+    "match_id": "J03WQQ",
+    "team_id": "DFL-CLU-00000P",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 22,
+    "match_id": "J03WQQ",
+    "team_id": "DFL-CLU-00000H",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 23,
+    "match_id": "J03WQQ",
+    "team_id": "DFL-CLU-00000P",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 24,
+    "match_id": "J03WR9",
+    "team_id": "DFL-CLU-00000I",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 25,
+    "match_id": "J03WR9",
+    "team_id": "DFL-CLU-00000P",
+    "section": "firstHalf"
+  },
+  {
+    "stratum": 26,
+    "match_id": "J03WR9",
+    "team_id": "DFL-CLU-00000I",
+    "section": "secondHalf"
+  },
+  {
+    "stratum": 27,
+    "match_id": "J03WR9",
+    "team_id": "DFL-CLU-00000P",
+    "section": "secondHalf"
+  }
+]
